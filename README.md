@@ -1,4 +1,3 @@
-````markdown
 # File Handling in Python
 
 This project demonstrates basic file handling techniques in Python, such as writing to a file, reading from a file, appending to a file, reading line by line, checking content, and handling exceptions.
@@ -41,7 +40,7 @@ This is an appended line.
 The word 'appended' was found.
 The file does not exist.
 
-```
+````
 
 ## Disclaimer
 
@@ -52,4 +51,3 @@ This project is also part of a **portfolio showcase** to demonstrate my understa
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-```
